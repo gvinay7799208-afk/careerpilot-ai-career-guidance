@@ -87,6 +87,34 @@ The main objective of CareerPilot is to help students and job seekers build bett
 **Project Type:** Web-Based Career Guidance Platform
 
 **Domain:** Artificial Intelligence and Web Development
+## 📸 Project Screenshots
+
+### Dashboard
+![CareerPilot Dashboard](screenshots/dashboard.png)
+
+### Resume Builder
+![Resume Builder](screenshots/resume-builder.png)
+
+### AI Resume Analyzer
+![Resume Analyzer](screenshots/resume-analyzer.png)
+
+### Job Matching
+![Job Matching](screenshots/job-matching.png)
+
+### Skill Gap Analyzer
+![Skill Gap](screenshots/skill-gap.png)
+
+### Career Readiness
+![Career Readiness](screenshots/career-readiness.png)
+
+### Application Tracker
+![Applications](screenshots/applications.png)
+
+### Job Recommendations
+![Recommendations](screenshots/recommendations.png)
+
+### User Profile
+![User Profile](screenshots/profile.png)
 
 **Development:** Group Project
 
